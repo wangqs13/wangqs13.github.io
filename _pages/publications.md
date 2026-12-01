@@ -365,7 +365,7 @@ author_profile: true
       <div class="pub-content">
         <div class="pub-title">Quantum composite hypothesis testing with small error.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=2XPlNkwAAAAJ&hl=en">Chenghua Liu</a> and Qisheng Wang.</div>
-        <div class="pub-arxiv">In <em>Advances in Neural Information Processing Systems 39</em> (NeurIPS 2026), to appear.</div>
+        <div class="pub-arxiv">In <em>Advances in Neural Information Processing Systems 39</em> (NeurIPS 2026), to appear. <a href="https://arxiv.org/abs/2611.39646">arXiv:2611.39646</a>.</div>
       </div>
     </div>
   </li>
@@ -523,7 +523,7 @@ author_profile: true
       <div class="pub-content">
         <div class="pub-title">Logarithmic-regret quantum learning algorithms for zero-sum games.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a>, <a href="https://scholar.google.com/citations?user=2uXdu7AAAAAJ&hl=en">Zhengfeng Ji</a>, <a href="https://scholar.google.com/citations?user=ny0ZgiQAAAAJ&hl=en">Tongyang Li</a>, and Qisheng Wang.</div>
-        <div class="pub-arxiv">In <em>Advances in Neural Information Processing Systems 36</em> (NeurIPS 2023), pp. 31177-31203, 2024. URL: <a href="https://papers.nips.cc/paper_files/paper/2023/hash/637df18481a6aa74238bd2cafff94cb9-Abstract-Conference.html">https://papers.nips.cc/paper_files/paper/2023/hash/637df18481a6aa74238bd2cafff94cb9-Abstract-Conference.html</a>. <a href="https://arxiv.org/abs/2304.14197">arXiv:2304.14197</a>.</div>
+        <div class="pub-arxiv">In <em>Advances in Neural Information Processing Systems 36</em> (NeurIPS 2023), pp. 31177-31203, 2024. <a href="https://doi.org/10.52202/075280-1359">doi:10.52202/075280-1359</a>. <a href="https://arxiv.org/abs/2304.14197">arXiv:2304.14197</a>.</div>
         <div class="pub-extra">Presented as a seminar talk at the QML/ALGO Group Meeting organized by <a href="https://scholar.google.it/citations?user=Ll_7ZDgAAAAJ&hl=en">Mina Doosti</a> in the University of Edinburgh in 2024.</div>
         <div class="pub-extra">Presented as a <a href="https://qip2024.tw/site/mypage.aspx?pid=263&lang=en&sid=1522">poster</a> at <a href="https://qip2024.tw/site/page.aspx?pid=901&sid=1522&lang=en">the 27th Conference on Quantum Information Processing (QIP 2024)</a>.</div>
         <div class="pub-extra">Presented (online by <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a> and in-person by me) as a <a href="https://neurips.cc/virtual/2023/poster/72771">poster</a> at <a href="https://neurips.cc/Conferences/2023">the 37th Annual Conference on Neural Information Processing Systems (NeurIPS 2023)</a>.</div>
@@ -573,6 +573,16 @@ author_profile: true
 </style>
 
 <ul class="pub-list">
+  <li>
+    <div class="pub-item">
+      <span class="pub-number">[P27]</span>
+      <div class="pub-content">
+        <div class="pub-title">Optimal trace distance estimation.</div>
+        <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=tH-CpGcAAAAJ&hl=en">Ziyun Chen</a>, <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a>, and Qisheng Wang.</div>
+        <div class="pub-arxiv"><a href="https://arxiv.org/abs/2611.32530">arXiv:2611.32530</a>, 2026.</div>
+      </div>
+    </div>
+  </li>
   <li>
     <div class="pub-item">
       <span class="pub-number">[P26]</span>
@@ -657,8 +667,8 @@ author_profile: true
     <div class="pub-item">
       <span class="pub-number">[P18]</span>
       <div class="pub-content">
-        <div class="pub-title">Breaking the quadratic barrier for von Neumann entropy estimation.</div>
-        <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a> and Qisheng Wang.</div>
+        <div class="pub-title">Optimal von Neumann entropy estimation.</div>
+        <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=tH-CpGcAAAAJ&hl=en">Ziyun Chen</a>, <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a>, and Qisheng Wang.</div>
         <div class="pub-arxiv"><a href="https://arxiv.org/abs/2608.11151">arXiv:2608.11151</a>, 2026.</div>
       </div>
     </div>
