@@ -60,6 +60,7 @@ redirect_from:
 
 ## Conference Review
 
+* [*STOC 2027 (59th ACM Symposium on Theory of Computing)*](https://acm-stoc.org/stoc2027/), Atlanta, Georgia, United States, 2027.
 * [*QIP 2027 (30th Annual Quantum Information Processing Conference)*](https://qipconference.org/2027/), Singapore, 2027.
 * [*ITCS 2027 (18th Innovations in Theoretical Computer Science)*](https://itcs-conf.org/), Berkeley, California, United States, 2026.
 * [*SODA 2027 (ACM-SIAM Symposium on Discrete Algorithms 2027)*](https://www.siam.org/conferences-events/siam-conferences/soda27/), Philadelphia, Pennsylvania, United States, 2026.
