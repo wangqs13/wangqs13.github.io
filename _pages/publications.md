@@ -44,6 +44,16 @@ author_profile: true
 <ul class="pub-list">
   <li>
     <div class="pub-item">
+      <span class="pub-number">[J25]</span>
+      <div class="pub-content">
+        <div class="pub-title">Quantum algorithms for Uhlmann transformation.</div>
+        <div class="pub-authors"><span style="color:blue">Ⓒ</span> <a href="https://scholar.google.com/citations?user=8vB7hGQAAAAJ&hl=en">Takeru Utsumi</a>, <a href="https://scholar.google.com/citations?user=CpkyDoMAAAAJ&hl=en">Yoshifumi Nakata</a>, Qisheng Wang, and <a href="https://scholar.google.com/citations?user=UAe-79QAAAAJ&hl=en">Ryuji Takagi</a>.</div>
+        <div class="pub-journal"><em>PRX Quantum</em>, to appear, 2027. <a href="https://doi.org/10.1103/fwd3-drn9">doi:10.1103/fwd3-drn9</a>. <a href="https://arxiv.org/abs/2509.03619">arXiv:2509.03619</a>.</div>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="pub-item">
       <span class="pub-number">[J24]</span>
       <div class="pub-content">
         <div class="pub-title">Space-bounded quantum state testing via space-efficient quantum singular value transformation.</div>
@@ -575,7 +585,7 @@ author_profile: true
 <ul class="pub-list">
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P27]</span>
+      <span class="pub-number">[P26]</span>
       <div class="pub-content">
         <div class="pub-title">Optimal trace distance estimation.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=tH-CpGcAAAAJ&hl=en">Ziyun Chen</a>, <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a>, and Qisheng Wang.</div>
@@ -585,7 +595,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P26]</span>
+      <span class="pub-number">[P25]</span>
       <div class="pub-content">
         <div class="pub-title">Optimal min-entropy estimation with high probability.</div>
         <div class="pub-authors">Qisheng Wang.</div>
@@ -595,7 +605,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P25]</span>
+      <span class="pub-number">[P24]</span>
       <div class="pub-content">
         <div class="pub-title">On estimating quantum divergences with $p$-power means.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=U1TGq_gAAAAJ&hl=en">Jinge Bao</a>, <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a>, and Qisheng Wang.</div>
@@ -605,7 +615,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P24]</span>
+      <span class="pub-number">[P23]</span>
       <div class="pub-content">
         <div class="pub-title">Optimal diamond distance estimation for unitary channels.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=U1TGq_gAAAAJ&hl=en">Jinge Bao</a> and Qisheng Wang.</div>
@@ -615,7 +625,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P23]</span>
+      <span class="pub-number">[P22]</span>
       <div class="pub-content">
         <div class="pub-title">Optimal support size testing.</div>
         <div class="pub-authors">Qisheng Wang.</div>
@@ -625,7 +635,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P22]</span>
+      <span class="pub-number">[P21]</span>
       <div class="pub-content">
         <div class="pub-title">Settling the sample complexity of Rényi entropy estimation.</div>
         <div class="pub-authors">Qisheng Wang.</div>
@@ -635,7 +645,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P21]</span>
+      <span class="pub-number">[P20]</span>
       <div class="pub-content">
         <div class="pub-title">Quantum speedups for log-concave sampling from local structure.</div>
         <div class="pub-authors"><span style="color:blue">Ⓒ</span> <a href="https://scholar.google.com/citations?user=2XPlNkwAAAAJ&hl=en">Chenghua Liu</a>, Qisheng Wang, and <a href="https://scholar.google.com/citations?user=2uXdu7AAAAAJ&hl=en">Zhengfeng Ji</a>.</div>
@@ -645,7 +655,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P20]</span>
+      <span class="pub-number">[P19]</span>
       <div class="pub-content">
         <div class="pub-title">Towards optimal quantum estimators for state frame potential.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=U1TGq_gAAAAJ&hl=en">Jinge Bao</a>, <a href="https://scholar.google.com/citations?user=4D3FWQIAAAAJ&hl=en">Wang Fang</a>, <a href="https://scholar.google.com/citations?user=CpkyDoMAAAAJ&hl=en">Yoshifumi Nakata</a>, and Qisheng Wang.</div>
@@ -655,7 +665,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P19]</span>
+      <span class="pub-number">[P18]</span>
       <div class="pub-content">
         <div class="pub-title">Nearly sample-optimal estimators for quantum Rényi and Tsallis entropies.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=Ncvskw4AAAAJ&hl=en">Kean Chen</a> and Qisheng Wang.</div>
@@ -665,7 +675,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P18]</span>
+      <span class="pub-number">[P17]</span>
       <div class="pub-content">
         <div class="pub-title">Optimal von Neumann entropy estimation.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=tH-CpGcAAAAJ&hl=en">Ziyun Chen</a>, <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a>, and Qisheng Wang.</div>
@@ -675,7 +685,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P17]</span>
+      <span class="pub-number">[P16]</span>
       <div class="pub-content">
         <div class="pub-title">Optimal fidelity estimation when one state is pure via algorithmic Uhlmann transform.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=KJrYKwMAAAAJ&hl=en">Yupan Liu</a> and Qisheng Wang.</div>
@@ -685,7 +695,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P16]</span>
+      <span class="pub-number">[P15]</span>
       <div class="pub-content">
         <div class="pub-title">A unified complexity framework for quantum property testing.</div>
         <div class="pub-authors">Qisheng Wang.</div>
@@ -695,7 +705,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P15]</span>
+      <span class="pub-number">[P14]</span>
       <div class="pub-content">
         <div class="pub-title">Unitary synthesis with near-optimal T-count for near-Clifford unitaries.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=4D3FWQIAAAAJ&hl=en">Wang Fang</a>, <a href="https://scholar.google.com/citations?user=K_LnaH0AAAAJ&hl=en">Chris Heunen</a>, and Qisheng Wang.</div>
@@ -705,7 +715,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P14]</span>
+      <span class="pub-number">[P13]</span>
       <div class="pub-content">
         <div class="pub-title">Towards minimax estimation of high-order functionals by quantum arguments.</div>
         <div class="pub-authors">Qisheng Wang.</div>
@@ -715,7 +725,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P13]</span>
+      <span class="pub-number">[P12]</span>
       <div class="pub-content">
         <div class="pub-title">Estimating fidelity to a reference quantum state.</div>
         <div class="pub-authors">Qisheng Wang.</div>
@@ -725,7 +735,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P12]</span>
+      <span class="pub-number">[P11]</span>
       <div class="pub-content">
         <div class="pub-title">On estimating Schatten norm and power distances between quantum states.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=KJrYKwMAAAAJ&hl=en">Yupan Liu</a> and Qisheng Wang.</div>
@@ -735,7 +745,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P11]</span>
+      <span class="pub-number">[P10]</span>
       <div class="pub-content">
         <div class="pub-title">Quantum enhanced rare event discovery and sampling.</div>
         <div class="pub-authors"><span style="color:blue">Ⓒ</span> <a href="https://scholar.google.com/citations?user=r2I_WtAAAAAJ&hl=en">Naixu Guo</a>, <a href="https://scholar.google.com/citations?user=gciMEcAAAAAJ&hl=en">Po-Wei Huang</a>, Qisheng Wang, <a href="https://scholar.google.com/citations?user=TW2UNOsAAAAJ&hl=en">Jayne Thompson</a>, <a href="https://scholar.google.com/citations?user=XWHSBmUAAAAJ&hl=en">Patrick Rebentrost</a>, <a href="https://scholar.google.com/citations?user=ZBDAby4AAAAJ&hl=en">Mile Gu</a>, <a href="https://scholar.google.com/citations?user=Duq4ILMAAAAJ&hl=en">Chengran Yang</a>.</div>
@@ -745,7 +755,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P10]</span>
+      <span class="pub-number">[P9]</span>
       <div class="pub-content">
         <div class="pub-title">Quantum time lower bounds by permutation invariance.</div>
         <div class="pub-authors">Qisheng Wang.</div>
@@ -755,7 +765,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P9]</span>
+      <span class="pub-number">[P8]</span>
       <div class="pub-content">
         <div class="pub-title">Trace estimation of quantum state powers: Sample complexity and computational hardness.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=Ncvskw4AAAAJ&hl=en">Kean Chen</a>, <a href="https://scholar.google.com/citations?user=KJrYKwMAAAAJ&hl=en">Yupan Liu</a>, and Qisheng Wang.</div>
@@ -765,7 +775,7 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P8]</span>
+      <span class="pub-number">[P7]</span>
       <div class="pub-content">
         <div class="pub-title">A list of complexity bounds for property testing by quantum sample-to-query lifting.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=Ncvskw4AAAAJ&hl=en">Kean Chen</a>, Qisheng Wang, and <a href="https://scholar.google.com/citations?user=_CHPF-kAAAAJ&hl=en">Zhicheng Zhang</a>.</div>
@@ -775,21 +785,11 @@ author_profile: true
   </li>
   <li>
     <div class="pub-item">
-      <span class="pub-number">[P7]</span>
+      <span class="pub-number">[P6]</span>
       <div class="pub-content">
         <div class="pub-title">On estimating the quantum Tsallis relative entropy.</div>
         <div class="pub-authors"><span style="color:green">Ⓐ</span> <a href="https://scholar.google.com/citations?user=U1TGq_gAAAAJ&hl=en">Jinge Bao</a>, <a href="https://scholar.google.com/citations?user=b8i9J_QAAAAJ&hl=en">Minbo Gao</a>, and Qisheng Wang.</div>
         <div class="pub-arxiv"><a href="https://arxiv.org/abs/2510.00752">arXiv:2510.00752</a>, 2025.</div>
-      </div>
-    </div>
-  </li>
-  <li>
-    <div class="pub-item">
-      <span class="pub-number">[P6]</span>
-      <div class="pub-content">
-        <div class="pub-title">Quantum algorithms for Uhlmann transformation.</div>
-        <div class="pub-authors"><span style="color:blue">Ⓒ</span> <a href="https://scholar.google.com/citations?user=8vB7hGQAAAAJ&hl=en">Takeru Utsumi</a>, <a href="https://scholar.google.com/citations?user=CpkyDoMAAAAJ&hl=en">Yoshifumi Nakata</a>, Qisheng Wang, and <a href="https://scholar.google.com/citations?user=UAe-79QAAAAJ&hl=en">Ryuji Takagi</a>.</div>
-        <div class="pub-arxiv"><a href="https://arxiv.org/abs/2509.03619">arXiv:2509.03619</a>, 2025.</div>
       </div>
     </div>
   </li>
