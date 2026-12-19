@@ -5,6 +5,8 @@ permalink: /presentations/
 author_profile: true
 ---
 
+* 2026/12/17: **A Unified Complexity Framework for Quantum Property Testing** (based on [arXiv:2608.02600](https://arxiv.org/abs/2608.02600)) as a talk invited by [Yuxiang Yang](https://scholar.google.com/citations?user=jpFFDKcAAAAJ&hl=en) at the 2026 QICI Shanghai Workshop held by the School of Computing and Data Science, The University of Hong Kong (Shanghai Campus), Zhangjiang, Shanghai.
+* 2026/11/06: **A Unified Complexity Framework for Quantum Property Testing** (based on [arXiv:2608.02600](https://arxiv.org/abs/2608.02600)) as an invited [talk (1 hour)](https://www.bilibili.com/video/BV12wUuzkEZ7) at the 6th SJTU-CS Global Lunch Seminar Series in 2026.
 * 2026/08/27: **Sample-Optimal Quantum Estimators for Pure-State Trace Distance and Fidelity via Samplizer** (based on [arXiv:2410.21201](https://arxiv.org/abs/2410.21201)) as an invited talk at [Quantum Theory and Operator Theory conference (QTOT 2026)](https://www.bimsa.cn/research_detail/QTOT2026.html).
 * 2026/07/09: **Strict Hierarchy for Quantum Channel Certification to Unitary** (based on [arXiv:2604.26900](https://arxiv.org/abs/2604.26900)) as a contributed talk at [the 53rd International Colloquium on Automata, Languages, and Programming (ICALP 2026)](https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/).
 * 2026/07/08: **Sample-Optimal Quantum Estimators for Pure-State Trace Distance and Fidelity via Samplizer** (based on [arXiv:2410.21201](https://arxiv.org/abs/2410.21201)) as a contributed talk at [the 53rd International Colloquium on Automata, Languages, and Programming (ICALP 2026)](https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/).
