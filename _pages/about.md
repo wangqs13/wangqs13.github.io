@@ -21,6 +21,10 @@ I received my B.Sc. degree and Ph.D. degree from the [Department of Computer Sci
   * Quantum Computing
   * Algorithms and Complexity
 
+## Pinned News
+
+* 2026/12/21: I served as a PC Member of [QCTiP 2027](https://2027.qctip.com). Submissions are welcome!
+
 ## History
 
 ### 2026
