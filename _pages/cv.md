@@ -28,8 +28,9 @@ redirect_from:
 
 ## Conference Service
 
+* [*QCTiP 2027 (8th Conference on Quantum Computing Theory in Practice)*](https://2027.qctip.com/submission.html), Program Committee Member, Leiden, the Netherlands, 2027.
 * [*CCPQT 2026 (5th IEEE International Conference on Computing, Communication, Perception and Quantum Technology)*](https://www.ccpqt.org/), Chair of "Quantum Software: Theory and Development" Seminar, Huludao, China, 2026.
-* [*QCE 2026 (IEEE International Conference on Quantum Computing and Engineering 2025)*](https://qce.quantum.ieee.org/2026/committees/technical-papers-program-committee/), Program Committee Member, Toronto, Ontario, Canada, 2026.
+* [*QCE 2026 (IEEE International Conference on Quantum Computing and Engineering 2026)*](https://qce.quantum.ieee.org/2026/committees/technical-papers-program-committee/), Program Committee Member, Toronto, Ontario, Canada, 2026.
 * [*TQC 2026 (21st Conference on the Theory of Quantum Computation, Communication, and Cryptography)*](https://tqc-conference.org/2026/team/), Program Committee Member, Sherbrooke, Québec, Canada, 2026.
 * [*QCE 2025 (IEEE International Conference on Quantum Computing and Engineering 2025)*](https://qce.quantum.ieee.org/2025/technical-papers-program-committee/), Program Committee Member, Albuquerque, New Mexico, United States, 2025.
 * [*QCE 2024 (IEEE International Conference on Quantum Computing and Engineering 2024)*](https://qce.quantum.ieee.org/2024/committees/program-committee/), Program Committee Member, Québec, Canada, 2024.
