@@ -11,10 +11,14 @@ redirect_from:
 
 ## Education
 
-* B.Sc. in Computer Science, Tsinghua University, 2017
 * Ph.D. in Computer Science, Tsinghua University, 2022
   * Thesis: *Sequential Quantum Circuits: Formal Models and Verification*
-  * Advisor: Prof. Mingsheng Ying
+  * Advisor: Prof. [Mingsheng Ying](https://scholar.google.com/citations?user=jjPif6cAAAAJ&hl=en)
+  * Related Papers: <a href="https://wangqs13.github.io/publications/#J1">[J1]</a> & <a href="https://wangqs13.github.io/publications/#J3">[J3]</a>
+* B.Sc. in Computer Science, Tsinghua University, 2017
+  * Thesis: *Quantum Büchi Automata*
+  * Advisor: Prof. [Mingsheng Ying](https://scholar.google.com/citations?user=jjPif6cAAAAJ&hl=en)
+  * Related Papers: <a href="https://wangqs13.github.io/publications/#J1">[J13]</a>
 
 ## Professional Experience
 
