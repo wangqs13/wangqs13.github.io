@@ -195,7 +195,7 @@ author_profile: true
     <div class="pub-item">
       <span class="pub-number">[J13]</span>
       <div class="pub-content">
-        <div class="pub-title">Quantum Büchi automata.</div>
+        <div class="pub-title"><a name="J13"></a>Quantum Büchi automata.</div>
         <div class="pub-authors"><span style="color:blue">Ⓒ</span> Qisheng Wang and <a href="https://scholar.google.com/citations?user=jjPif6cAAAAJ&hl=en">Mingsheng Ying</a>.</div>
         <div class="pub-journal"><em>Theoretical Computer Science</em>, 1012: 114740, 2024. <a href="https://doi.org/10.1016/j.tcs.2024.114740">doi:10.1016/j.tcs.2024.114740</a>. <a href="https://arxiv.org/abs/1804.08982">arXiv:1804.08982</a>.</div>
       </div>
@@ -300,7 +300,7 @@ author_profile: true
     <div class="pub-item">
       <span class="pub-number">[J3]</span>
       <div class="pub-content">
-        <div class="pub-title">Equivalence checking of sequential quantum circuits.</div>
+        <div class="pub-title"><a name="J3"></a>Equivalence checking of sequential quantum circuits.</div>
         <div class="pub-authors"><span style="color:blue">Ⓒ</span> Qisheng Wang, Riling Li, and <a href="https://scholar.google.com/citations?user=jjPif6cAAAAJ&hl=en">Mingsheng Ying</a>.</div>
         <div class="pub-journal"><em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems</em>, 41(9): 3143-3156, 2022. <a href="https://doi.org/10.1109/TCAD.2021.3117506">doi:10.1109/TCAD.2021.3117506</a>. <a href="https://arxiv.org/abs/1811.07722">arXiv:1811.07722</a>.</div>
       </div>
@@ -320,7 +320,7 @@ author_profile: true
     <div class="pub-item">
       <span class="pub-number">[J1]</span>
       <div class="pub-content">
-        <div class="pub-title">Equivalence checking of quantum finite-state machines.</div>
+        <div class="pub-title"><a name="J1"></a>Equivalence checking of quantum finite-state machines.</div>
         <div class="pub-authors"><span style="color:blue">Ⓒ</span> Qisheng Wang, <a href="https://scholar.google.com/citations?user=jJ0y2JEAAAAJ&hl=en">Junyi Liu</a>, and <a href="https://scholar.google.com/citations?user=jjPif6cAAAAJ&hl=en">Mingsheng Ying</a>.</div>
         <div class="pub-journal"><em>Journal of Computer and System Sciences</em>, 116: 1-21, 2021. <a href="https://doi.org/10.1016/j.jcss.2020.08.004">doi:10.1016/j.jcss.2020.08.004</a>. <a href="https://arxiv.org/abs/1901.02173">arXiv:1901.02173</a>.</div>
       </div>
