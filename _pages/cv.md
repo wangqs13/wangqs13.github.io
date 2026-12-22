@@ -18,7 +18,7 @@ redirect_from:
 * B.Sc. in Computer Science, Tsinghua University, 2017
   * Thesis: *Quantum Büchi Automata*
   * Advisor: Prof. [Mingsheng Ying](https://scholar.google.com/citations?user=jjPif6cAAAAJ&hl=en)
-  * Related Papers: <a href="https://wangqs13.github.io/publications/#J1">[J13]</a>
+  * Related Papers: <a href="https://wangqs13.github.io/publications/#J13">[J13]</a>
 
 ## Professional Experience
 
